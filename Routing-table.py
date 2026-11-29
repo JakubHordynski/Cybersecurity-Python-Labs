@@ -33,5 +33,8 @@ for (IP, CIDR), Gateway in PrefixANDIP.items():
             BetterCIDR = CIDR
             BestRoute = (IP, CIDR)
 
-print("Routing through: ", Remember[BestRoute])
+if BestRoute is not None:
+    print("Routing through: ", Remember[BestRoute])
+else:
+    print("No route")
 
