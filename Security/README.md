@@ -5,9 +5,9 @@ Defensive Python scripts focused on intrusion detection logic, host process moni
 ## Highlighted Labs
 * **[`Little-IDS.py`](./Little-IDS.py)** — Multi-rule mini Intrusion Detection System flagging SSH brute-force attempts, oversized packets, port scans, and RDP traffic.
 * **[`Suspicious-processes-detector.py`](./Suspicious-processes-detector.py)** — Host process monitor flagging anomalous CPU/RAM usage and matching process names against known malware keywords.
-* **[`Password-entropy.py`](./Password-entropy.py)** — Calculates password entropy in bits ($L \cdot \log_2(R)$) based on character pool size and length, grading resistance against brute-force attacks.
+* **[`Password-entropy.py`](./Analysis-of-password-strength-entropy.py)** — Calculates password entropy in bits ($L \cdot \log_2(R)$) based on character pool size and length, grading resistance against brute-force attacks.
 
-## 📄 Scripts
+## Scripts
 
 | Script | Description |
 | :--- | :--- |
@@ -19,7 +19,7 @@ Defensive Python scripts focused on intrusion detection logic, host process moni
 | [`Heartbleed.py`](./Heartbleed.py) | Checks host OpenSSL versions against known Heartbleed-vulnerable releases. |
 | [`Privilege-chmod-analysis.py`](./Privilege-chmod-analysis.py) | Translates numeric Linux `chmod` permissions (e.g., `755`) into symbolic `rwx` notation. |
 | [`Password-checker.py`](./Password-checker.py) | Evaluates password strength based on length and character-set diversity. |
-| [`Password-entropy.py`](./Password-entropy.py) | Calculates password entropy in bits ($L \cdot \log_2(R)$) and grades overall strength. |
+| [`Analysis-of-password-strength-entropy`](./Analysis-of-password-strength-entropy.py) | Calculates password entropy in bits ($L \cdot \log_2(R)$) and grades overall strength. |
 
 ## Usage
 
