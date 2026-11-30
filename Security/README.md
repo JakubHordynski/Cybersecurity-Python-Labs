@@ -1,6 +1,3 @@
-### 3. `Security/README.md`
-
-```markdown
 # 🔍 Security & Log Analysis Labs
 
 [← Back to main repository](../README.md)
