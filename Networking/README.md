@@ -1,7 +1,5 @@
 # 🌐 Networking Labs
 
-[← Back to main repository](../README.md)
-
 From-scratch Python scripts practicing IPv4 mechanics, CIDR calculations, routing logic, and port analysis using only the Python standard library.
 
 ## ⭐ Highlighted Lab
