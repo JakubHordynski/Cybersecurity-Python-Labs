@@ -1,8 +1,4 @@
-### 4. `Cryptography/README.md`
-
 # 🔐 Cryptography Labs (Educational)
-
-[← Back to main repository](../README.md)
 
 From-scratch implementations of classical symmetric ciphers built to understand basic encryption and decryption mechanics.
 
