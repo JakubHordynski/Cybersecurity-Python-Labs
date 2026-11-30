@@ -1,6 +1,3 @@
-### 2. `Networking/README.md`
-
-```markdown
 # 🌐 Networking Labs
 
 [← Back to main repository](../README.md)
