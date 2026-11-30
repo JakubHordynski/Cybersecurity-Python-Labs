@@ -1,6 +1,5 @@
 ### 4. `Cryptography/README.md`
 
-```markdown
 # 🔐 Cryptography Labs (Educational)
 
 [← Back to main repository](../README.md)
