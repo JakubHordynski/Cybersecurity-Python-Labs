@@ -5,7 +5,7 @@ Defensive Python scripts focused on intrusion detection logic, host process moni
 ## Highlighted Labs
 * **[`Little-IDS.py`](./Little-IDS.py)** — Multi-rule mini Intrusion Detection System flagging SSH brute-force attempts, oversized packets, port scans, and RDP traffic.
 * **[`Suspicious-processes-detector.py`](./Suspicious-processes-detector.py)** — Host process monitor flagging anomalous CPU/RAM usage and matching process names against known malware keywords.
-* **[`Password-entropy.py`](./Analysis-of-password-strength-entropy.py)** — Calculates password entropy in bits ($L \cdot \log_2(R)$) based on character pool size and length, grading resistance against brute-force attacks.
+* **[`Analysis-of-password-strength-entropy.py`](./Analysis-of-password-strength-entropy.py)** — Calculates password entropy in bits ($L \cdot \log_2(R)$) based on character pool size and length, grading resistance against brute-force attacks.
 
 ## Scripts
 
