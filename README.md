@@ -1,4 +1,4 @@
-# 🛡️ Cybersecurity Python Labs
+# Cybersecurity Python Labs
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/Dependencies-Standard%20Library%20Only-brightgreen)
@@ -10,17 +10,17 @@ Each category below contains its own directory with source files and a dedicated
 
 ---
 
-## 📂 Categories
+## Categories
 
 | Directory | Scripts | Focus Area |
 | :--- | :---: | :--- |
-| **[🌐 Networking](./Networking)** | 6 | IPv4 addressing, CIDR/subnetting, Longest Prefix Match routing, and port scanning/analysis. |
-| **[🔍 Security](./Security)** | 9 | Rule-based IDS, host process monitoring, log/APT analysis, vulnerability checks, Linux permissions, and password strength/entropy. |
-| **[🔐 Cryptography](./Cryptography)** | 3 | Educational implementations of classical ciphers (XOR, Vigenère, Caesar). |
+| **[Networking](./Networking)** | 6 | IPv4 addressing, CIDR/subnetting, Longest Prefix Match routing, and port scanning/analysis. |
+| **[Security](./Security)** | 9 | Rule-based IDS, host process monitoring, log/APT analysis, vulnerability checks, Linux permissions, and password strength/entropy. |
+| **[Cryptography](./Cryptography)** | 3 | Educational implementations of classical ciphers (XOR, Vigenère, Caesar). |
 
 ---
 
-## 🚀 Usage
+## Usage
 
 No external packages required — all scripts run on standard **Python 3.x**:
 
