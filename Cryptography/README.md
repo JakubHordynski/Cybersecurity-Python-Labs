@@ -1,8 +1,8 @@
-# 🔐 Cryptography Labs (Educational)
+# Cryptography Labs (Educational)
 
 From-scratch implementations of classical symmetric ciphers built to understand basic encryption and decryption mechanics.
 
-## 📄 Scripts
+## Scripts
 
 | Script | Description |
 | :--- | :--- |
@@ -10,7 +10,7 @@ From-scratch implementations of classical symmetric ciphers built to understand 
 | [`Vigenere-cipher.py`](./Vigenere-cipher.py) | Classical polyalphabetic Vigenère cipher (encrypt/decrypt). |
 | [`Cezar-cipher.py`](./Cezar-cipher.py) | Classical Caesar shift cipher (encrypt/decrypt). |
 
-## 🚀 Usage
+## Usage
 
 ```bash
 python XOR-cipher.py
