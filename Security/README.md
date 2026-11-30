@@ -1,6 +1,4 @@
-# 🔍 Security & Log Analysis Labs
-
-[← Back to main repository](../README.md)
+# 🔍 Security & Log Analysis Lab
 
 Defensive Python scripts focused on intrusion detection logic, host process monitoring, log parsing, vulnerability matching, Linux permissions, and password analysis.
 
