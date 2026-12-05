@@ -1,11 +1,11 @@
-# 🌐 Networking Labs
+# Networking Labs
 
 From-scratch Python scripts practicing IPv4 mechanics, CIDR calculations, routing logic, and port analysis using only the Python standard library.
 
-## ⭐ Highlighted Lab
+## Highlighted Lab
 * **[`Routing-table.py`](./Routing-table.py)** — Implements **Longest Prefix Match (LPM)** routing from scratch by converting IPv4 addresses and CIDR prefixes into 8-bit binary representations.
 
-## 📄 Scripts
+## Scripts
 
 | Script | Description |
 | :--- | :--- |
@@ -16,7 +16,7 @@ From-scratch Python scripts practicing IPv4 mechanics, CIDR calculations, routin
 | [`Ports-analysis.py`](./Ports-analysis.py) | Parses port scan outputs to count open/closed ports and flag high-numbered ports (`> 1024`). |
 | [`Port-scanner.py`](./Port-scanner.py) | Simulates a host port scanner across user-specified ports and summarizes open services. |
 
-## 🚀 Usage
+## Usage
 
 ```bash
 python Routing-table.py
